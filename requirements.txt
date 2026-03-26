@@ -1,1 +1,6 @@
 streamlit
+openai
+pymupdf
+pillow
+pandas
+streamlit-cropper
